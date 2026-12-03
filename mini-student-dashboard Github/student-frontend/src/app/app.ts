@@ -11,7 +11,7 @@ import { Student } from './student';
   styleUrl: './app.css'
 })
 export class App implements OnInit {
-  private readonly apiUrl = 'http://localhost:8080/api/students';
+  private readonly apiUrl = 'http://localhost:8083/api/students';
 
   students = signal<Student[]>([]);
   loading = signal(false);
