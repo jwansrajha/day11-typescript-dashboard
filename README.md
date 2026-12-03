@@ -86,11 +86,11 @@ cd student-backend
 
 Backend URL:
 
-`http://localhost:8080`
+`http://localhost:8083`
 
 Test the API:
 
-`http://localhost:8080/api/students`
+`http://localhost:8083/api/students`
 
 ### 3. Run the Frontend
 
@@ -104,7 +104,7 @@ npm start
 
 Frontend URL:
 
-`http://localhost:4200`
+`http://localhost:4208`
 
 ## Learning Outcomes
 
