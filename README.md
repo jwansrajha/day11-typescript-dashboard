@@ -8,9 +8,9 @@ A standalone internship practice project that uses TypeScript in an Angular dash
 
 ## Run locally
 
-Requires Node.js compatible with the Angular version in `student-frontend/package.json`, Java 17+, Maven, and PostgreSQL.
+Requires Node.js compatible with the Angular version in `student-frontend/package.json`, Java 21+, Maven, and PostgreSQL.
 
-1. Start PostgreSQL and create the local `student_demo` database if needed. See `student-backend/src/main/resources/application.properties` for the connection settings. Pass your password through `DB_PASSWORD`; do not commit credentials.
+1. Start PostgreSQL and create the local `student_demo` database if needed. See `student-backend/src/main/resources/application.properties` for the connection settings. Use `DB_USER` and `DB_PASSWORD` for your credentials; do not commit credentials.
 2. In one terminal, start the API:
 
    ```sh
