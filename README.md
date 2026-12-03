@@ -86,11 +86,11 @@ cd student-backend
 
 Backend URL:
 
-`http://localhost:8083`
+`http://localhost:8084`
 
 Test the API:
 
-`http://localhost:8083/api/students`
+`http://localhost:8084/api/students`
 
 ### 3. Run the Frontend
 
@@ -104,7 +104,7 @@ npm start
 
 Frontend URL:
 
-`http://localhost:4208`
+`http://localhost:4210`
 
 ## Learning Outcomes
 
@@ -125,3 +125,7 @@ During Day 10, I learned and practiced:
 Computer Science Student – Birzeit University
 
 Internship Training – Asal Technologies
+
+## Day 11: TypeScript Fundamentals
+
+This branch extends the Day 10 dashboard with a typed student status and a pass/fail display. The Angular frontend runs on port 4210; the Spring Boot API runs on port 8084. The Day 10 version remains on the main branch.

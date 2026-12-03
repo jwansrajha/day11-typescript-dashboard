@@ -14,7 +14,7 @@ import org.springframework.web.server.ResponseStatusException;
 
 @RestController
 @RequestMapping("/api/students")
-@CrossOrigin(origins = "http://localhost:4208")
+@CrossOrigin(origins = "http://localhost:4210")
 public class StudentController {
 
     private final JdbcTemplate jdbcTemplate;

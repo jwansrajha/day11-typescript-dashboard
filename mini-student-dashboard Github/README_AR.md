@@ -42,7 +42,7 @@ mvn spring-boot:run
 
 إذا أنتِ أصلًا بتستخدمي مستخدم مختلف (مثل jwanrajha) حطيه بدل postgres.
 
-**اختبار:** افتحي `http://localhost:8083/api/students` لازم تشوفي JSON فيه Jwan وLina وMarwan.
+**اختبار:** افتحي `http://localhost:8084/api/students` لازم تشوفي JSON فيه Jwan وLina وMarwan.
 
 إذا Backend رفض الاتصال بقاعدة البيانات: راجعي اسم database، username، password، port 5432.
 
@@ -57,7 +57,7 @@ npm install
 npm start
 ```
 
-افتحي `http://localhost:4208`، المفروض تشوفي الطلاب الثلاثة. املئي الاسم والعلامة واضغطي Add student، ثم اضغطي Refresh وتأكدي إنه الطالب ما اختفى. ممكن تشوفيه أيضًا في pgAdmin:
+افتحي `http://localhost:4210`، المفروض تشوفي الطلاب الثلاثة. املئي الاسم والعلامة واضغطي Add student، ثم اضغطي Refresh وتأكدي إنه الطالب ما اختفى. ممكن تشوفيه أيضًا في pgAdmin:
 
 ```sql
 SELECT * FROM students ORDER BY id;
@@ -113,14 +113,14 @@ ng new student-frontend --routing=false --style=css
 - `@GetMapping`: التعامل مع GET.
 - `@PostMapping`: التعامل مع POST.
 - `JdbcTemplate`: تنفيذ SQL من Java.
-- `@CrossOrigin`: السماح لصفحة localhost:4208 بالاتصال على localhost:8083 من المتصفح.
+- `@CrossOrigin`: السماح لصفحة localhost:4210 بالاتصال على localhost:8084 من المتصفح.
 - `subscribe`: معالجة نتيجة HTTP أو الخطأ لما يوصل.
 - `signal`: متغير Angular تفاعلي لما يتغير بتتحدث الواجهة.
 - `[(ngModel)]`: ربط مدخلات المستخدم مع متغيرات الـComponent.
 
 ## 7. أخطاء شائعة
 
-- CORS error: افحصي وجود `@CrossOrigin(origins = "http://localhost:4208")` على Controller.
+- CORS error: افحصي وجود `@CrossOrigin(origins = "http://localhost:4210")` على Controller.
 - 404 على `/api/students`: تأكدي إن Backend شغال والعنوان صحيح.
 - Database authentication failed: افحصي DB_USER و DB_PASSWORD.
 - `mvn: command not found`: ثبتي Maven أو استخدمي `mvnw` من المشروع المولد من Spring Initializr.
@@ -133,4 +133,4 @@ ng new student-frontend --routing=false --style=css
 
 ### Local ports
 
-Angular: http://localhost:4208 · Spring Boot: http://localhost:8083.
+Angular: http://localhost:4210 · Spring Boot: http://localhost:8084.

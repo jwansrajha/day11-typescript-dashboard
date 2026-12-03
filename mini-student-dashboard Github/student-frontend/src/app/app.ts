@@ -16,7 +16,7 @@ type StudentStatus = 'active' | 'inactive';
 })
 export class App implements OnInit {
 
-  private readonly apiUrl = 'http://localhost:8083/api/students';
+  private readonly apiUrl = 'http://localhost:8084/api/students';
 
   // Students data
   students = signal<Student[]>([]);
